@@ -1,13 +1,13 @@
 {
   "name": "lineswatch",
-  "author": "Tito",
+  "author": "spirou91",
   "version": "3.0.0",
   "keywords": ["pebble-app"],
   "private": true,
   "dependencies": {},
   "pebble": {
     "displayName": "LinesWatch",
-    "uuid": "1f8a52ab-4e33-4226-a89f-46ab2ab500b5",
+    "uuid": "c0cb12bd-714a-49d8-b1f7-b5209cbc4f1b",
     "sdkVersion": "3",
     "enableMultiJS": true,
     "targetPlatforms": ["aplite", "basalt", "diorite", "emery", "flint"],
